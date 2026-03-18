@@ -66,7 +66,7 @@ function App() {
                   onClick={function () {
                     const newTodos = todos.map(function (t1) {
                       if (t.id === t1.id) {
-                        // 클릭이 된 그놈이다
+                        // 클릭이 된 그놈
                         return { ...t1, completed: !t1.completed };
                       } else {
                         return t1;

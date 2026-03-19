@@ -14,7 +14,7 @@ function App() {
       id: 2, // 고유 식별자 (숫자)
       title: "할일2", // 할일 제목 (문자열)
       completed: true, // 완료 여부 (불리언)
-      createdAt: new Date(), // 생성 시간
+      createdAt: new Date(), // 생성 시
     },
   ]);
 
